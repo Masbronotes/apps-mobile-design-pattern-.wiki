@@ -1,0 +1,23 @@
+- https://inspirationmobile.tumblr.com/
+- http://www.mobile-patterns.com/
+- https://onepagelove.com/
+- http://www.mobilemozaic.com/
+- https://uimovement.com/
+- https://www.uplabs.com/material
+- http://inspired-ui.com/
+- http://androidux.com/
+- http://collectui.com/
+- http://iosfonts.com/
+- http://www.uiparade.com/
+- http://uiresource.com/
+- http://www.lovelyui.com/
+- https://freebiesbug.com/
+- https://dribbble.com/
+- http://uigarage.net/
+- http://ui.theultralinx.com/
+- https://www.invisionapp.com/tethr
+- https://www.uplabs.com/ios
+- https://pttrns.com/
+- https://medium.muz.li/?gi=f5478f2a5596
+- http://color.farm/
+
